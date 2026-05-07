@@ -1,0 +1,6 @@
+@Academico_HostAddress = http://localhost:5073
+
+GET {{Academico_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
