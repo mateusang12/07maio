@@ -5,7 +5,7 @@
         public int Id { get; set; }
         public double Valor { get; set; }
 
-        
+        public Nota() { }
         public int AlunoId { get; set; }
         public Aluno Aluno { get; set; }
 

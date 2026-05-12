@@ -9,7 +9,6 @@ namespace Academicos.Models
         public string CPF { get; set; }
         public string Especialidade { get; set; }
 
-        // Relacionamento: Um professor pode lecionar várias disciplinas (Turmas)
         public List<Disciplina> Disciplinas { get; set; }
     }
 }
